@@ -1,8 +1,8 @@
 <?php
-$server = "localhost";
-$dbUser = "root";
-$dbPass = "";
-$dbName = "phplogin";
+$server = "sql12.freesqldatabase.com";
+$dbUser = "sql12833569";
+$dbPass = "7sp5PEn9jp";
+$dbName = "sql12833569";
 
 $conn = new mysqli($server, $dbUser, $dbPass, $dbName);
 
